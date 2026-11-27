@@ -1,0 +1,19 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Maven
+target/
+
+# Конфигурация с реальными паролями (НЕ КОММИТИТЬ!)
+config.properties
+
+# Системные файлы Windows
+Thumbs.db
+desktop.ini
+
+# Логи
+*.log
