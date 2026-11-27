@@ -1,0 +1,8 @@
+# Database Configuration
+db.url=jdbc:mysql://localhost:3306/clothing_store?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+db.username=root
+db.password=your_password_here
+
+# Application Settings
+app.name=Clothing Store App
+app.version=1.0
